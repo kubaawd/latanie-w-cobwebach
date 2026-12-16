@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "cobweb_firework",
+  "version": "${version}",
+  "name": "Cobweb Firework",
+  "description": "Allows firework rocket use while the player is inside cobwebs.",
+  "environment": "*",
+  "entrypoints": {
+    "main": []
+  },
+  "mixins": [
+    "cobweb_firework.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "1.21.4",
+    "java": ">=21"
+  }
+}
